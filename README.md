@@ -1,9 +1,11 @@
 # BidiMD
 
-**BidiMD** by **BTF Kabir** — RTL Markdown Preview for Persian & Arabic (and Hebrew) in **VS Code** & **Cursor**.  
+**BidiMD** by **[Mohammad Pouya Ghourchiani](https://ghourchiani.ir)** (BTF Kabir) — RTL Markdown Preview for Persian & Arabic (and Hebrew) in **VS Code** & **Cursor**.  
 No workbench patch. Code blocks stay LTR.
 
-اکستنشن **BidiMD** از **BTF Kabir** — مارک‌داون فارسی راست‌چین، کد دست‌نخورده. بدون پچ هسته.
+اکستنشن **BidiMD** از **[محمدپویا قورچیانی](https://ghourchiani.ir)** (BTF Kabir) — مارک‌داون فارسی راست‌چین، کد دست‌نخورده. بدون پچ هسته.
+
+Project page: https://ghourchiani.ir/projects/bidimd
 
 ---
 
@@ -12,7 +14,7 @@ No workbench patch. Code blocks stay LTR.
 - VS Marketplace / Open VSX: search **`BidiMD`**
 - Or: `ext install BTF-Kabir.bidimd`
 
-Made by **BTF Kabir** · Taught on **[Tekoya](https://www.youtube.com/@Tekoya-learn)** · [Telegram](https://t.me/Tekoya_Learn)
+Made by **[Mohammad Pouya Ghourchiani](https://ghourchiani.ir)** (BTF Kabir) · Taught on **[Tekoya](https://www.youtube.com/@Tekoya-learn)** · [Telegram](https://t.me/Tekoya_Learn)
 
 ## Quick start
 
